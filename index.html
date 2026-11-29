@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pawiwahan Kencana Agung — Undangan Pernikahan Adat Jawa Bernuansa Emas.">
+  <title>Pawiwahan Kencana Agung — Undangan Adat Jawa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="gate-locked">
+  <a href="#main-content" class="skip-link">Langsung ke isi undangan</a>
+
+  <!-- Backsound Otomatis saat Gerbang Diklik, Disentuh, atau Discroll -->
+  <audio id="bg-music" src="Assets/beauty%20and%20the%20beat.mp3" loop preload="auto"></audio>
+
+  <!-- Hamburger Melayang Mengikuti Scroll -->
+  <button
+    type="button"
+    id="hamburger-btn"
+    class="hamburger-btn"
+    aria-label="Buka menu navigasi"
+    aria-expanded="false"
+    aria-controls="nav-drawer"
+  >
+    <span class="hamburger-lines" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+    </span>
+    <span class="hamburger-text">Menu</span>
+  </button>
+
+  <div id="nav-backdrop" class="nav-backdrop" hidden></div>
+
+  <nav id="nav-drawer" class="nav-drawer" aria-label="Navigasi Undangan" aria-hidden="true">
+    <div class="drawer-header">
+      <svg class="gunungan-mark" viewBox="0 0 64 96" width="26" height="40" aria-hidden="true">
+        <path d="M32 4C21 22 9 42 7 68C6 79 15 87 32 92C49 87 58 79 57 68C55 42 43 22 32 4Z" fill="none" stroke="currentColor" stroke-width="2.4"/>
+        <path d="M32 16V84M19 44C26 39 38 39 45 44M15 62C25 56 39 56 49 62" fill="none" stroke="currentColor" stroke-width="1.7"/>
+      </svg>
+      <span class="drawer-title">Kencana Agung</span>
+      <button type="button" id="close-drawer-btn" class="drawer-close" aria-label="Tutup menu navigasi">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+          <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <ul class="drawer-links">
+      <li><a href="#beranda" class="drawer-link">Beranda Pendopo</a></li>
+      <li><a href="#mempelai" class="drawer-link">Mempelai</a></li>
+      <li><a href="#momen" class="drawer-link">4 Potret Momen</a></li>
+      <li><a href="#acara" class="drawer-link">Waktu &amp; Tempat</a></li>
+      <li><a href="#rsvp" class="drawer-link">Konfirmasi &amp; Doa</a></li>
+      <li><a href="#hadiah" class="drawer-link">Tandha Tresna</a></li>
+    </ul>
+
+    <div class="drawer-footer">
+      <p class="drawer-note">Minggu Pahing, 20 Desember 2026</p>
+    </div>
+  </nav>
+
+  <!-- Gerbang Pembuka Video (Assets/vic.mp4) -->
+  <section id="gate-overlay" class="gate-overlay" aria-label="Gerbang Pembuka Undangan">
+    <video
+      id="gate-video"
+      class="gate-video"
+      src="Assets/vic.mp4"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="auto"
+      aria-hidden="true"
+    ></video>
+    <div class="gate-gold-scrim" aria-hidden="true"></div>
+
+    <div class="gate-content">
+      <div class="gate-frame">
+        <svg class="gunungan-mark gate-gunungan" viewBox="0 0 80 120" width="52" height="78" aria-hidden="true">
+          <path d="M40 5C25 28 11 52 9 84C8 97 19 107 40 115C61 107 72 97 71 84C69 52 55 28 40 5Z" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M40 16V105M23 54C32 48 48 48 57 54M19 76C31 69 49 69 61 76" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        </svg>
+        <p class="gate-kicker">Serat Ulem Pawiwahan Ageng</p>
+        <h1 class="gate-names">
+          <span>Raden Bagus Arya</span>
+          <span class="gate-amp">&amp;</span>
+          <span>Raden Ajeng Sekar</span>
+        </h1>
+        <p class="gate-date">Minggu Pahing &bull; 20 Desember 2026</p>
+
+        <button type="button" id="open-gate-btn" class="btn-gold-gate">
+          <span>Buka Undangan</span>
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path d="M12 5V19M6 13L12 19L18 13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <p class="gate-hint">Ketuk tombol, sentuh layar, atau gulir untuk membuka</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Konten Utama Satu Halaman -->
+  <main id="main-content">
+    <!-- Hero Emas Mewah -->
+    <header id="beranda" class="hero-gold">
+      <div class="gold-filigree" aria-hidden="true"></div>
+      <div class="container hero-box">
+        <p class="hero-tag">Pawiwahan Kencana Adat Jawa</p>
+        <h2 class="hero-couple">Arya &amp; Sekar</h2>
+        <div class="gold-rule" aria-hidden="true">
+          <span></span>
+          <i class="diamond-mark"></i>
+          <span></span>
+        </div>
+        <p class="hero-quote">
+          &ldquo;Manunggaling cipta, rasa, lan karsa ingkang linambaran berkahing Gusti Kang Murbeng Dumadi.&rdquo;
+        </p>
+        <div class="hero-badge">Yogyakarta &bull; 20 Desember 2026</div>
+      </div>
+    </header>
+
+    <!-- 2 Foto Mempelai -->
+    <section id="mempelai" class="section-obsidian">
+      <div class="gold-filigree" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker-gold">Atur Pambagyo Harjo</p>
+          <h2 class="title-gold">Ingkang Hamengku Karsa &amp; Mempelai</h2>
+          <p class="desc-gold">
+            Kanthi nyuwun pangestu saha rahmat Allah SWT, kula sakulawarga ngaturaken undangan pawiwahan putra-putri kula.
+          </p>
+        </div>
+
+        <div class="two-couple-grid">
+          <!-- Foto 1 dari 2 Foto Mempelai -->
+          <article class="royal-portrait-card reveal">
+            <div class="portrait-frame">
+              <img
+                src="Assets/FOTO-PRIA.jpg"
+                alt="Potret Mempelai Pria Raden Bagus Arya Wijaya dengan busana adat emas"
+                width="600"
+                height="900"
+                loading="lazy"
+              >
+            </div>
+            <div class="portrait-body">
+              <span class="portrait-role">Mempelai Pria</span>
+              <h3 class="portrait-name">Raden Bagus Arya Wijaya, S.T.</h3>
+              <p class="portrait-sub">
+                Putra pambayun saking Bapak K.R.T. Hendro Wijaya &amp; Ibu R.Ay. Sulastri Kusumawardhani
+              </p>
+            </div>
+          </article>
+
+          <!-- Foto 2 dari 2 Foto Mempelai -->
+          <article class="royal-portrait-card reveal">
+            <div class="portrait-frame">
+              <img
+                src="Assets/FOTO-WANITA.jpg"
+                alt="Potret Mempelai Wanita Raden Ajeng Sekar Arum dengan busana adat emas"
+                width="600"
+                height="900"
+                loading="lazy"
+              >
+            </div>
+            <div class="portrait-body">
+              <span class="portrait-role">Mempelai Wanita</span>
+              <h3 class="portrait-name">Raden Ajeng Sekar Arum, S.Pd.</h3>
+              <p class="portrait-sub">
+                Putri ragil saking Bapak R.M. Bambang Suryopranoto &amp; Ibu R.Ng. Endang Retnowati
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Foto Prewedding di Halaman Utama -->
+    <section id="momen" class="section-champagne">
+      <div class="gold-filigree-light" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker-bronze">Sekar Kedhaton</p>
+          <h2 class="title-bronze">Empat Potret Momen Pilihan</h2>
+          <p class="desc-bronze">
+            Ketuk salah satu potret untuk melihat tampilan penuh.
+          </p>
+        </div>
+
+        <div class="four-photo-grid">
+          <figure class="moment-card reveal">
+            <button type="button" class="moment-btn" data-index="0" aria-label="Perbesar Potret Momen 1">
+              <img src="Assets/FOTO1.jpg" alt="Potret Momen 1 Arya dan Sekar" width="600" height="800" loading="lazy">
+              <figcaption class="moment-caption">Potret I &mdash; Wewangunan Adat</figcaption>
+            </button>
+          </figure>
+
+          <figure class="moment-card reveal">
+            <button type="button" class="moment-btn" data-index="1" aria-label="Perbesar Potret Momen 2">
+              <img src="Assets/FOTO2.jpg" alt="Potret Momen 2 Arya dan Sekar" width="600" height="800" loading="lazy">
+              <figcaption class="moment-caption">Potret II &mdash; Cahaya Kencana</figcaption>
+            </button>
+          </figure>
+
+          <figure class="moment-card reveal">
+            <button type="button" class="moment-btn" data-index="2" aria-label="Perbesar Potret Momen 3">
+              <img src="Assets/FOTO3.jpg" alt="Potret Momen 3 Arya dan Sekar" width="600" height="800" loading="lazy">
+              <figcaption class="moment-caption">Potret III &mdash; Prasetya Lulut</figcaption>
+            </button>
+          </figure>
+
+          <figure class="moment-card reveal">
+            <button type="button" class="moment-btn" data-index="3" aria-label="Perbesar Potret Momen 4">
+              <img src="Assets/FOTO4.jpg" alt="Potret Momen 4 Arya dan Sekar" width="600" height="800" loading="lazy">
+              <figcaption class="moment-caption">Potret IV &mdash; Pangestu Luhur</figcaption>
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Waktu, Hitung Mundur & Papan Acara -->
+    <section id="acara" class="section-obsidian">
+      <div class="gold-filigree" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker-gold">Wekdal Saha Papan</p>
+          <h2 class="title-gold">Reroncening Adicara</h2>
+        </div>
+
+        <div class="countdown-strip reveal" aria-label="Hitung mundur hari acara">
+          <div class="count-cell">
+            <span id="cd-days" class="count-val">00</span>
+            <span class="count-lbl">Hari</span>
+          </div>
+          <div class="count-cell">
+            <span id="cd-hours" class="count-val">00</span>
+            <span class="count-lbl">Jam</span>
+          </div>
+          <div class="count-cell">
+            <span id="cd-minutes" class="count-val">00</span>
+            <span class="count-lbl">Menit</span>
+          </div>
+          <div class="count-cell">
+            <span id="cd-seconds" class="count-val">00</span>
+            <span class="count-lbl">Detik</span>
+          </div>
+        </div>
+
+        <div class="schedule-grid">
+          <article class="gold-box reveal">
+            <span class="box-tag">Adicara I</span>
+            <h3>Akad Nikah &amp; Panggih</h3>
+            <p class="box-time">Minggu Pahing, 20 Desember 2026 &bull; 08.00 WIB</p>
+            <p class="box-place">Pendopo Ageng Kencana, Jl. Kaliurang Km. 8, Yogyakarta</p>
+            <a href="https://maps.google.com/?q=Yogyakarta" target="_blank" rel="noopener noreferrer" class="btn-gold-outline">
+              Buka Peta Lokasi
+            </a>
+          </article>
+
+          <article class="gold-box reveal">
+            <span class="box-tag">Adicara II</span>
+            <h3>Pawiwahan &amp; Resepsi</h3>
+            <p class="box-time">Minggu Pahing, 20 Desember 2026 &bull; 11.00 WIB</p>
+            <p class="box-place">Balai Kencana Sasana Hinggil, Yogyakarta</p>
+            <a href="https://maps.google.com/?q=Sasana+Hinggil+Yogyakarta" target="_blank" rel="noopener noreferrer" class="btn-gold-outline">
+              Buka Peta Lokasi
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- RSVP & Doa Restu -->
+    <section id="rsvp" class="section-champagne">
+      <div class="gold-filigree-light" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker-bronze">Atur Pangestu</p>
+          <h2 class="title-bronze">Konfirmasi Rawuh &amp; Serat Doa</h2>
+        </div>
+
+        <div class="rsvp-grid">
+          <form id="rsvp-form" class="rsvp-card reveal" novalidate>
+            <div class="field">
+              <label for="guest-name">Nama Lengkap</label>
+              <input type="text" id="guest-name" name="guestName" placeholder="Nama panjenengan" autocomplete="name" required>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="guest-status">Kehadiran</label>
+                <select id="guest-status" name="guestStatus">
+                  <option value="InsyaAllah Rawuh">InsyaAllah Rawuh</option>
+                  <option value="Dereng Saged Rawuh">Berhalangan Hadir</option>
+                  <option value="Taksih Nyocogaken">Menyesuaikan Waktu</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="guest-count">Jumlah Tamu</label>
+                <select id="guest-count" name="guestCount">
+                  <option value="1 Orang">1 Orang</option>
+                  <option value="2 Orang">2 Orang</option>
+                  <option value="Keluarga">Keluarga</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="guest-wish">Doa &amp; Ucapan</label>
+              <textarea id="guest-wish" name="guestWish" rows="4" placeholder="Serat doa pangestu kagem penganten..." required></textarea>
+            </div>
+
+            <p id="form-feedback" class="feedback" role="status" aria-live="polite"></p>
+
+            <div class="rsvp-actions">
+              <button type="submit" class="btn-gold-solid">Kirim Ucapan</button>
+              <button type="button" id="wa-rsvp-btn" class="btn-dark-solid">Kirim ke WhatsApp</button>
+            </div>
+          </form>
+
+          <div class="wishes-card reveal">
+            <div class="wishes-head">
+              <h3>Buku Tamu &amp; Doa</h3>
+              <span id="wish-count" class="wish-pill">2 Ucapan</span>
+            </div>
+            <div id="wishes-list" class="wishes-scroll">
+              <article class="wish-item">
+                <div class="wish-meta">
+                  <strong>Keluarga Besar R.M. Sutrisno</strong>
+                  <span>InsyaAllah Rawuh</span>
+                </div>
+                <p>Mugi dados kulawarga ingkang sakinah, mawaddah, warahmah, tansah pinaringan berkah.</p>
+              </article>
+              <article class="wish-item">
+                <div class="wish-meta">
+                  <strong>Anindya &amp; Keluarga</strong>
+                  <span>InsyaAllah Rawuh</span>
+                </div>
+                <p>Selamat menempuh bahtera rumah tangga Arya dan Sekar, semoga bahagia selalu.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tandha Tresna (Rekening Emas) -->
+    <section id="hadiah" class="section-obsidian">
+      <div class="gold-filigree" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker-gold">Tandha Tresna</p>
+          <h2 class="title-gold">Kintunan Berkah</h2>
+        </div>
+
+        <div class="gift-row">
+          <article class="gold-box center reveal">
+            <span class="box-tag">Bank Mandiri</span>
+            <p class="rek-num" id="rek-a">1370019283746</p>
+            <p class="rek-owner">a.n. Raden Bagus Arya Wijaya</p>
+            <button type="button" class="btn-gold-outline copy-btn" data-target="rek-a">Salin Rekening</button>
+          </article>
+
+          <article class="gold-box center reveal">
+            <span class="box-tag">Bank BCA</span>
+            <p class="rek-num" id="rek-b">8465192034</p>
+            <p class="rek-owner">a.n. Raden Ajeng Sekar Arum</p>
+            <button type="button" class="btn-gold-outline copy-btn" data-target="rek-b">Salin Rekening</button>
+          </article>
+        </div>
+        <p id="copy-msg" class="copy-msg" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal Lightbox 4 Foto -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Tampilan Penuh Foto" hidden>
+    <button type="button" id="lb-close" class="lb-ctrl lb-x" aria-label="Tutup">&times;</button>
+    <button type="button" id="lb-prev" class="lb-ctrl lb-l" aria-label="Foto sebelumnya">&#8249;</button>
+    <figure class="lb-box">
+      <img id="lb-img" src="" alt="">
+      <figcaption id="lb-cap"></figcaption>
+    </figure>
+    <button type="button" id="lb-next" class="lb-ctrl lb-r" aria-label="Foto berikutnya">&#8250;</button>
+  </div>
+
+  <footer class="footer-kencana">
+    <div class="container">
+      <p class="foot-thanks">Matur Nuwun Sanget</p>
+      <h2 class="foot-names">Arya &amp; Sekar</h2>
+      <p class="foot-sub">Pawiwahan Adat Jawa &bull; RXFatih</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
